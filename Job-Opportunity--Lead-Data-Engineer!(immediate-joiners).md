@@ -43,6 +43,6 @@ If interested, please share your updated CV on astha.deep@springml.com
 
 --
  
-Astha Deep
+Astha Deep|
 Recruitment Executive | SpringML
  
